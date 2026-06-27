@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DevInfor>
+<SinaWeibo AppKey="[SENSITIVE_APPKEY_MASKED]" AppSecret="[SENSITIVE_APPSECRET_MASKED]" RedirectUrl="http://sns.whalecloud.com/sina2/callback" />
+<Wechat AppId="[SENSITIVE_APPID_MASKED]" AppSecret="[SENSITIVE_APPSECRET_MASKED]" UserName="gh_afb25ac019c9" Path="pages/index/index.html?id=1" WithShareTicket="true" MiniprogramType="2" />
+<QQ AppId="[SENSITIVE_APPID_MASKED]" AppKey="[SENSITIVE_APPKEY_MASKED]" />
+<Facebook ConsumerKey="[SENSITIVE_CONSUMERKEY_MASKED]" ConsumerSecret="[SENSITIVE_CONSUMERSECRET_MASKED]" RedirectUrl="https://www.baidu.com/" />
+<WechatMoments AppId="[SENSITIVE_APPID_MASKED]" AppSecret="[SENSITIVE_APPSECRET_MASKED]" />
+<WechatFavorite AppId="[SENSITIVE_APPID_MASKED]" AppSecret="[SENSITIVE_APPSECRET_MASKED]" />
+<QZone AppId="[SENSITIVE_APPID_MASKED]" AppKey="[SENSITIVE_APPKEY_MASKED]" />
+</DevInfor>
